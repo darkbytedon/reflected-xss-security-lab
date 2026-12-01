@@ -1,0 +1,8 @@
+test_homepage_loads (test_xss.XSSTests.test_homepage_loads) ... ok
+test_normal_search (test_xss.XSSTests.test_normal_search) ... ok
+test_script_is_not_executable (test_xss.XSSTests.test_script_is_not_executable) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.051s
+
+OK

@@ -1,0 +1,11 @@
+test_remediated_application_escapes_script (test_xss_assessment.ReflectedXSSTests.test_remediated_application_escapes_script) ... ok
+test_remediated_homepage_loads (test_xss_assessment.ReflectedXSSTests.test_remediated_homepage_loads) ... ok
+test_remediated_normal_search (test_xss_assessment.ReflectedXSSTests.test_remediated_normal_search) ... ok
+test_vulnerable_application_reflects_raw_script (test_xss_assessment.ReflectedXSSTests.test_vulnerable_application_reflects_raw_script) ... ok
+test_vulnerable_homepage_loads (test_xss_assessment.ReflectedXSSTests.test_vulnerable_homepage_loads) ... ok
+test_vulnerable_normal_search (test_xss_assessment.ReflectedXSSTests.test_vulnerable_normal_search) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.102s
+
+OK

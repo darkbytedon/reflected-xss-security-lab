@@ -28,4 +28,4 @@ def home():
     return render_template_string(PAGE, search_term=search_term)
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=5002, debug=False)
+    app.run(host="127.0.0.1", port=5004, debug=False)
